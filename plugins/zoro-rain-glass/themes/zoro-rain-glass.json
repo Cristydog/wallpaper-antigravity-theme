@@ -1,0 +1,52 @@
+{
+  "id": "zoro-rain-glass",
+  "label": "Zoro Rain Glass",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b1615",
+    "foreground": "#eef6f3",
+    "primary": "#22f058",
+    "primaryForeground": "#041408",
+    "codeForeground": "#a7f7c2",
+    "sidebar": "#08131266",
+    "card": "#0c1b1959",
+    "homeGlow": "#22f05845",
+    "border": "#a8d4c830",
+    "cardBorder": "#34f5684d",
+    "link": "#54f582",
+    "success": "#32ed72",
+    "warning": "#facc15",
+    "error": "#f87171",
+    "sidebarStrong": "#081312b3",
+    "cardStrong": "#0c1b19a6",
+    "borderStrong": "#a8d4c855",
+    "cardBorderStrong": "#34f56877"
+  },
+  "syntax": {
+    "comment": "#6b857e",
+    "punctuation": "#8fa8a1",
+    "property": "#93c5fd",
+    "deleted": "#f87171",
+    "inserted": "#2ee86c",
+    "tag": "#34d399",
+    "constant": "#34d399",
+    "number": "#fbbf24",
+    "string": "#a7f3d0",
+    "attrName": "#6ee7b7",
+    "builtin": "#5eead4",
+    "operator": "#4ade80",
+    "variable": "#e2ece9",
+    "attrValue": "#a7f3d0",
+    "keyword": "#2ee86c",
+    "function": "#6ee7b7",
+    "className": "#5eead4",
+    "regex": "#fca5a5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/zoro-rain.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
