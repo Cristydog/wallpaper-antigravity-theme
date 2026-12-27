@@ -1,0 +1,57 @@
+{
+  "id": "ayaka-frost-glass",
+  "label": "Ayaka Frost Glass",
+  "mode": "dark",
+  "seeds": {
+    "background": "#08111e",
+    "foreground": "#f0f7ff",
+    "primary": "#38bdf8",
+    "primaryForeground": "#041221",
+    "codeForeground": "#a5d8ff",
+    "sidebar": "#07101c60",
+    "card": "#0b17285c",
+    "homeGlow": "#38bdf838",
+    "border": "#93c5fd26",
+    "cardBorder": "#38bdf844",
+    "link": "#60a5fa",
+    "success": "#34d399",
+    "warning": "#fbbf24",
+    "error": "#f472b6",
+    "sidebarStrong": "#07101cd9",
+    "cardStrong": "#0b1728d9",
+    "borderStrong": "#93c5fd44",
+    "cardBorderStrong": "#38bdf866"
+  },
+  "syntax": {
+    "comment": "#7c93b0",
+    "punctuation": "#94a3b8",
+    "property": "#7dd3fc",
+    "deleted": "#f472b6",
+    "inserted": "#34d399",
+    "tag": "#38bdf8",
+    "constant": "#a5b4fc",
+    "number": "#fbbf24",
+    "string": "#6ee7b7",
+    "attrName": "#93c5fd",
+    "builtin": "#67e8f9",
+    "operator": "#60a5fa",
+    "variable": "#e2e8f0",
+    "attrValue": "#6ee7b7",
+    "keyword": "#38bdf8",
+    "function": "#7dd3fc",
+    "className": "#67e8f9",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ayaka-frost.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ayaka-frost.jpg",
+      "rendering": "auto",
+      "opacity": 0.35
+    }
+  }
+}
